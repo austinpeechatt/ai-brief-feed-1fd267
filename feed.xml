@@ -21,7 +21,28 @@
       <itunes:name>Austin Peechatt</itunes:name>
       <itunes:email>austinpeechatt@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sun, 22 Nov 2026 11:48:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:01:46 +0000</lastBuildDate>
+    <item>
+      <title>Wednesday, December 16</title>
+      <description>• GPT‑6.3 Astra — OpenAI’s multimodal model that generates 2D/3D animation and full‑motion video from a single prompt, enabling rapid visual prototyping without external tools.
+• Gemini Decision 2 — Google’s multimodal decision model returns probability scores for yes/no or multiple‑choice queries in milliseconds, allowing instant classification of mixed media at low cost.
+• Claude Code — Anthropic’s coding assistant now accepts image and document attachments and includes shortcut keys, improving developer workflow and adding a config‑restore safety net.
+• sleepytoken — Open‑source tool that consumes unused nightly AI quota to run existing agents offline, delivering morning reports that turn idle tokens into prototypes.
+• Pawn — Lightweight chess transformer that plays without tree search, solving most DeepMind puzzles after brief training and running entirely in‑browser for low‑latency practice.
+• Dynamic Weird Machine Programming — New exploitation technique where a reasoning model customizes payloads in real time, showing AI‑augmented attackers can reliably exploit heap‑corruption bugs.</description>
+      <content:encoded><![CDATA[<ul><li>GPT‑6.3 Astra — OpenAI’s multimodal model that generates 2D/3D animation and full‑motion video from a single prompt, enabling rapid visual prototyping without external tools.</li><li>Gemini Decision 2 — Google’s multimodal decision model returns probability scores for yes/no or multiple‑choice queries in milliseconds, allowing instant classification of mixed media at low cost.</li><li>Claude Code — Anthropic’s coding assistant now accepts image and document attachments and includes shortcut keys, improving developer workflow and adding a config‑restore safety net.</li><li>sleepytoken — Open‑source tool that consumes unused nightly AI quota to run existing agents offline, delivering morning reports that turn idle tokens into prototypes.</li><li>Pawn — Lightweight chess transformer that plays without tree search, solving most DeepMind puzzles after brief training and running entirely in‑browser for low‑latency practice.</li><li>Dynamic Weird Machine Programming — New exploitation technique where a reasoning model customizes payloads in real time, showing AI‑augmented attackers can reliably exploit heap‑corruption bugs.</li></ul>]]></content:encoded>
+      <itunes:summary>• GPT‑6.3 Astra — OpenAI’s multimodal model that generates 2D/3D animation and full‑motion video from a single prompt, enabling rapid visual prototyping without external tools.
+• Gemini Decision 2 — Google’s multimodal decision model returns probability scores for yes/no or multiple‑choice queries in milliseconds, allowing instant classification of mixed media at low cost.
+• Claude Code — Anthropic’s coding assistant now accepts image and document attachments and includes shortcut keys, improving developer workflow and adding a config‑restore safety net.
+• sleepytoken — Open‑source tool that consumes unused nightly AI quota to run existing agents offline, delivering morning reports that turn idle tokens into prototypes.
+• Pawn — Lightweight chess transformer that plays without tree search, solving most DeepMind puzzles after brief training and running entirely in‑browser for low‑latency practice.
+• Dynamic Weird Machine Programming — New exploitation technique where a reasoning model customizes payloads in real time, showing AI‑augmented attackers can reliably exploit heap‑corruption bugs.</itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-16</guid>
+      <enclosure url="https://austinpeechatt.github.io/ai-brief-feed-1fd267/episodes/2026-12-16.mp3" length="4342638" type="audio/mpeg"/>
+      <itunes:duration>4:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sunday, November 22</title>
       <description>• Gemini 4 Hydrogen — an xhigh reasoning tier in the llm‑gemini plugin that yields much longer, more detailed outputs for research assistants and code generation.
