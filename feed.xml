@@ -21,7 +21,28 @@
       <itunes:name>Austin Peechatt</itunes:name>
       <itunes:email>austinpeechatt@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Wed, 16 Dec 2026 11:01:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:01:34 +0000</lastBuildDate>
+    <item>
+      <title>Thursday, December 17</title>
+      <description>• Gemini Live Duplex 1 — Google’s real‑time spoken and visual chat model that sees, hears, and speaks simultaneously, enabling fluid, on‑the‑fly brainstorming without turn‑taking delays.
+• Opensky — a free, locally‑run AI desktop agent for macOS, Windows, and Linux that executes voice or typed commands to control the OS without cloud dependencies.
+• Sleepytoken — an open‑source tool that harvests unused nightly AI quota to run your existing agents offline, delivering completed tasks like code fixes or drafts each morning.
+• Datasette Enrichments — a plugin for the Datasette publishing tool that adds row‑level transformations guided by LLM suggestions, simplifying tasks like geocoding or timestamp cleaning.
+• Meta’s Muse app (Muse Image 2 and Muse Video 2) — new generative models that create images and short videos from text prompts, turning a chatbot into an integrated creative studio.
+• Pawn — a tiny chess transformer with under a million parameters that plays at roughly 1900‑Elo, demonstrating strong offline play without search or large compute.</description>
+      <content:encoded><![CDATA[<ul><li>Gemini Live Duplex 1 — Google’s real‑time spoken and visual chat model that sees, hears, and speaks simultaneously, enabling fluid, on‑the‑fly brainstorming without turn‑taking delays.</li><li>Opensky — a free, locally‑run AI desktop agent for macOS, Windows, and Linux that executes voice or typed commands to control the OS without cloud dependencies.</li><li>Sleepytoken — an open‑source tool that harvests unused nightly AI quota to run your existing agents offline, delivering completed tasks like code fixes or drafts each morning.</li><li>Datasette Enrichments — a plugin for the Datasette publishing tool that adds row‑level transformations guided by LLM suggestions, simplifying tasks like geocoding or timestamp cleaning.</li><li>Meta’s Muse app (Muse Image 2 and Muse Video 2) — new generative models that create images and short videos from text prompts, turning a chatbot into an integrated creative studio.</li><li>Pawn — a tiny chess transformer with under a million parameters that plays at roughly 1900‑Elo, demonstrating strong offline play without search or large compute.</li></ul>]]></content:encoded>
+      <itunes:summary>• Gemini Live Duplex 1 — Google’s real‑time spoken and visual chat model that sees, hears, and speaks simultaneously, enabling fluid, on‑the‑fly brainstorming without turn‑taking delays.
+• Opensky — a free, locally‑run AI desktop agent for macOS, Windows, and Linux that executes voice or typed commands to control the OS without cloud dependencies.
+• Sleepytoken — an open‑source tool that harvests unused nightly AI quota to run your existing agents offline, delivering completed tasks like code fixes or drafts each morning.
+• Datasette Enrichments — a plugin for the Datasette publishing tool that adds row‑level transformations guided by LLM suggestions, simplifying tasks like geocoding or timestamp cleaning.
+• Meta’s Muse app (Muse Image 2 and Muse Video 2) — new generative models that create images and short videos from text prompts, turning a chatbot into an integrated creative studio.
+• Pawn — a tiny chess transformer with under a million parameters that plays at roughly 1900‑Elo, demonstrating strong offline play without search or large compute.</itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-17</guid>
+      <enclosure url="https://austinpeechatt.github.io/ai-brief-feed-1fd267/episodes/2026-12-17.mp3" length="3965639" type="audio/mpeg"/>
+      <itunes:duration>4:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Wednesday, December 16</title>
       <description>• GPT‑6.3 Astra — OpenAI’s multimodal model that generates 2D/3D animation and full‑motion video from a single prompt, enabling rapid visual prototyping without external tools.
