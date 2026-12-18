@@ -21,7 +21,28 @@
       <itunes:name>Austin Peechatt</itunes:name>
       <itunes:email>austinpeechatt@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Thu, 17 Dec 2026 11:01:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:01:45 +0000</lastBuildDate>
+    <item>
+      <title>Friday, December 18</title>
+      <description>• Gemini Live Duplex 1 — Google’s multimodal model that sees, hears, and speaks in real time, enabling uninterrupted conversational brainstorming and visual assistance.
+• Mistral 5 Nano — Mistral AI’s open‑weight model delivering frontier‑class reasoning on a single Hopper GPU, making advanced agents affordable on modest hardware.
+• Lowb.cc — an open‑source CLI that aggregates pricing, stock, and availability for dozens of AI services, providing searchable history and monitoring without API keys.
+• Inkling Interaction — Thinking Machines’ real‑time voice, video, and screen‑sharing model that stays listening and intervenes when needed, supporting live tutoring and instant visual creation.
+• llm-openai-via-codex plugin — restores compatibility with the latest OpenAI API by routing calls through existing Codex or ChatGPT sessions, avoiding migration costs.
+• Codex Rust client — adds keyboard‑first shortcuts like Vim motions and one‑click file opening, speeding transcript review and navigation for macOS and Linux users.</description>
+      <content:encoded><![CDATA[<ul><li>Gemini Live Duplex 1 — Google’s multimodal model that sees, hears, and speaks in real time, enabling uninterrupted conversational brainstorming and visual assistance.</li><li>Mistral 5 Nano — Mistral AI’s open‑weight model delivering frontier‑class reasoning on a single Hopper GPU, making advanced agents affordable on modest hardware.</li><li>Lowb.cc — an open‑source CLI that aggregates pricing, stock, and availability for dozens of AI services, providing searchable history and monitoring without API keys.</li><li>Inkling Interaction — Thinking Machines’ real‑time voice, video, and screen‑sharing model that stays listening and intervenes when needed, supporting live tutoring and instant visual creation.</li><li>llm-openai-via-codex plugin — restores compatibility with the latest OpenAI API by routing calls through existing Codex or ChatGPT sessions, avoiding migration costs.</li><li>Codex Rust client — adds keyboard‑first shortcuts like Vim motions and one‑click file opening, speeding transcript review and navigation for macOS and Linux users.</li></ul>]]></content:encoded>
+      <itunes:summary>• Gemini Live Duplex 1 — Google’s multimodal model that sees, hears, and speaks in real time, enabling uninterrupted conversational brainstorming and visual assistance.
+• Mistral 5 Nano — Mistral AI’s open‑weight model delivering frontier‑class reasoning on a single Hopper GPU, making advanced agents affordable on modest hardware.
+• Lowb.cc — an open‑source CLI that aggregates pricing, stock, and availability for dozens of AI services, providing searchable history and monitoring without API keys.
+• Inkling Interaction — Thinking Machines’ real‑time voice, video, and screen‑sharing model that stays listening and intervenes when needed, supporting live tutoring and instant visual creation.
+• llm-openai-via-codex plugin — restores compatibility with the latest OpenAI API by routing calls through existing Codex or ChatGPT sessions, avoiding migration costs.
+• Codex Rust client — adds keyboard‑first shortcuts like Vim motions and one‑click file opening, speeding transcript review and navigation for macOS and Linux users.</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-18</guid>
+      <enclosure url="https://austinpeechatt.github.io/ai-brief-feed-1fd267/episodes/2026-12-18.mp3" length="3785499" type="audio/mpeg"/>
+      <itunes:duration>3:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Thursday, December 17</title>
       <description>• Gemini Live Duplex 1 — Google’s real‑time spoken and visual chat model that sees, hears, and speaks simultaneously, enabling fluid, on‑the‑fly brainstorming without turn‑taking delays.
