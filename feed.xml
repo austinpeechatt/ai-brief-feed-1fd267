@@ -21,7 +21,28 @@
       <itunes:name>Austin Peechatt</itunes:name>
       <itunes:email>austinpeechatt@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 18 Dec 2026 11:01:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:01:55 +0000</lastBuildDate>
+    <item>
+      <title>Sunday, December 20</title>
+      <description>• GPT‑Live 1.2 — OpenAI’s full‑duplex voice‑and‑video model that can see, hear, and speak simultaneously, enabling real‑time visual assistance on phones and API.
+• Claude Code — Anthropic’s coding assistant toolchain now exposing MCP‑server skills, earlier‑results view, and thumbnail previews, making terminal debugging more visual and efficient.
+• Lowb — An open‑source portal that aggregates pricing and availability for hundreds of AI services, offering a CLI and markdown endpoint for instant cost queries.
+• Intelligent UI — OpenAI’s beta feature that compiles model responses into interactive widgets, diagrams, and mini‑apps, turning ChatGPT output into native‑like user interfaces.
+• Cogentic — Google Gemini’s multi‑agent system for mathematical proof discovery that decomposes problems, assigns specialized agents, and assembles formal proofs, advancing AI‑assisted research.
+• WorldAAKit — An open‑source evaluation framework that standardises world‑model testing across visual, causal, and temporal tasks, providing reproducible, plug‑in benchmarks without GPU requirements.</description>
+      <content:encoded><![CDATA[<ul><li>GPT‑Live 1.2 — OpenAI’s full‑duplex voice‑and‑video model that can see, hear, and speak simultaneously, enabling real‑time visual assistance on phones and API.</li><li>Claude Code — Anthropic’s coding assistant toolchain now exposing MCP‑server skills, earlier‑results view, and thumbnail previews, making terminal debugging more visual and efficient.</li><li>Lowb — An open‑source portal that aggregates pricing and availability for hundreds of AI services, offering a CLI and markdown endpoint for instant cost queries.</li><li>Intelligent UI — OpenAI’s beta feature that compiles model responses into interactive widgets, diagrams, and mini‑apps, turning ChatGPT output into native‑like user interfaces.</li><li>Cogentic — Google Gemini’s multi‑agent system for mathematical proof discovery that decomposes problems, assigns specialized agents, and assembles formal proofs, advancing AI‑assisted research.</li><li>WorldAAKit — An open‑source evaluation framework that standardises world‑model testing across visual, causal, and temporal tasks, providing reproducible, plug‑in benchmarks without GPU requirements.</li></ul>]]></content:encoded>
+      <itunes:summary>• GPT‑Live 1.2 — OpenAI’s full‑duplex voice‑and‑video model that can see, hear, and speak simultaneously, enabling real‑time visual assistance on phones and API.
+• Claude Code — Anthropic’s coding assistant toolchain now exposing MCP‑server skills, earlier‑results view, and thumbnail previews, making terminal debugging more visual and efficient.
+• Lowb — An open‑source portal that aggregates pricing and availability for hundreds of AI services, offering a CLI and markdown endpoint for instant cost queries.
+• Intelligent UI — OpenAI’s beta feature that compiles model responses into interactive widgets, diagrams, and mini‑apps, turning ChatGPT output into native‑like user interfaces.
+• Cogentic — Google Gemini’s multi‑agent system for mathematical proof discovery that decomposes problems, assigns specialized agents, and assembles formal proofs, advancing AI‑assisted research.
+• WorldAAKit — An open‑source evaluation framework that standardises world‑model testing across visual, causal, and temporal tasks, providing reproducible, plug‑in benchmarks without GPU requirements.</itunes:summary>
+      <pubDate>Sun, 20 Dec 2026 11:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-20</guid>
+      <enclosure url="https://austinpeechatt.github.io/ai-brief-feed-1fd267/episodes/2026-12-20.mp3" length="6667327" type="audio/mpeg"/>
+      <itunes:duration>6:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Friday, December 18</title>
       <description>• Gemini Live Duplex 1 — Google’s multimodal model that sees, hears, and speaks in real time, enabling uninterrupted conversational brainstorming and visual assistance.
